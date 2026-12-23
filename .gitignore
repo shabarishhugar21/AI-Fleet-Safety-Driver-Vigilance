@@ -1,0 +1,44 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+venv311/
+env/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.*
+secrets.*
+
+# Driver-specific data and generated reports
+/templates
+driver_profile.json
+driver_alert_history.csv
+driver_safety_log.csv
+Fleet_Safety_Report.pdf
+driver_alert_bar_chart.png
+driver_alert_pie_chart.png
+drowsiness_alarm.wav
+
+# Test, build, and editor artifacts
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+.vscode/
+*.tmp
+*.bak
+*.swp
+Thumbs.db
+desktop.ini
